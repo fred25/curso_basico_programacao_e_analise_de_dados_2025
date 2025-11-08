@@ -22,6 +22,8 @@ https://www.canva.com/design/DAG2X0zPyoo/m8rqohB9Vn2FvczfxSU8Ng/edit?utm_content
 
 - Cursos CS50 de Harvard (Gratuito!)[https://pll.harvard.edu/course/cs50-introduction-computer-science]
 - BroCode (Canal no youtube)[https://www.youtube.com/watch?v=ix9cRaBkVe0]
+- Corey Schafer (canal no youtube)[https://www.youtube.com/@coreyms]
+- Playlist do prof. Bruno Grisci em IA[https://www.youtube.com/playlist?list=PLLUEUvJhgJJCIU73Spcz6r36PXA2Ugl6E]
 - Rosalind problems (Site com desafios de bioinformática)[https://rosalind.info/problems/list-view/]
 
 ---
